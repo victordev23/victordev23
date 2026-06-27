@@ -1,4 +1,4 @@
-## Hi there 👋
+## bem vindo ao meu perfil 👋
 
 <!--
 **victordev23/victordev23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Atualmente estou estudando Técnico em Analise e Desenvolvimento de Sistema na Etec de Cerquilho 
+
+Possuo conhecimento em;
+<ul >
+    <li>Linguagem: JavaScript, Java Python</li>
+    <li>     Visual Studio Code</li>
+    <li>
+    <li>Banco de Dados: My
+    <li>Sistema Operacionais: Windows e LinuX</li>
+    
